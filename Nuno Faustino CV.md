@@ -25,8 +25,8 @@ Executive leadership driving fintech data transformation and advanced AI innovat
 <key-achievements-creditspring-2024>
 - Architect and execute enterprise-wide data strategy and AI governance framework <br>
 - Lead development and implementation of company-wide AI policies and ethical guidelines <br>
-- Built comprehensive AI pipeline infrastructure in productution including RAG systems and Analyst Agents<br>
-- Developed intelligent Agent AI solutions for automated database querying and insights <br>
+- Built comprehensive AI pipeline infrastructure in production, including RAG systems and Analyst Agents<br>
+- Developed intelligent agentic AI solutions for automated database querying and insights <br>
 - Implemented end-to-end ML pipelines with advanced vector search capabilities <br>
 - Created knowledge management systems leveraging large language models <br>
 - Extended team of 25+ across data science, engineering, and analytics functions <br>
@@ -79,7 +79,7 @@ Foundational role establishing data science capabilities and ML infrastructure.
 <key-roles>
 
 **Data Science and Visualisation Manager** - Lloyds Banking Group, London
-- Led Risk Innovation division improving GINI scores by 30%
+- Led Risk Innovation division improving GINI scores by 5 percentage points (c. 30% relative)
 - Managed £1M+ project portfolio delivering fraud detection solutions
 
 **European Director of Analytics** - Aegate, London
@@ -111,7 +111,7 @@ Foundational role establishing data science capabilities and ML infrastructure.
 <technical-leadership>
 
 ## Technical Leadership
-- **AI/ML Platforms:** TensorFlow, PyTorch, Scikit-learn, LLMs, Neural Networks, RAG Systems, Agent AI
+- **AI/ML Platforms:** TensorFlow, PyTorch, Scikit-learn, LLMs, Neural Networks, RAG Systems, Agentic AI
 - **Vector Databases:** Pinecone, Weaviate, ChromaDB, FAISS, Vector Search Optimization
 - **Cloud Architecture:** Azure (ADF/Fabric), AWS, Databricks, PySpark
 - **Data Infrastructure:** Snowflake, Redshift, Delta Lake, Data Mesh/Lakehouse
@@ -138,6 +138,5 @@ Visionary leader focused on driving innovation across multiple sectors while ens
 <board-advisory>
 
 ## Board & Advisory Roles
-- CEO/CTO/COO of Data Value Innovation Company (Stealth)
 - Cubs Leader, Scouts Organisation
 </board-advisory>
