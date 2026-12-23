@@ -19,7 +19,7 @@ Data and AI executive with 20+ years of experience turning data into commercial 
 - Took AI into production, with RAG systems and analyst agents that query databases automatically
 - Extended the team to 25+ across data science, engineering and analytics
 - Built end-to-end ML pipelines with vector search and LLM-based knowledge management systems
-- Established a data mesh architecture that gives teams across the business better access to data
+- Established a medallion lakehouse architecture that gives teams across the business better access to data
 
 ### Head of Data Solutions, Maximus UK, London
 *2024*
